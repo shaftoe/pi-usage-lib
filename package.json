@@ -30,10 +30,10 @@
     "release:dry-run": "semantic-release --dry-run"
   },
   "dependencies": {
-    "temporal-polyfill": "^1.0.8"
+    "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
-    "@alexanderfortin/semantic-release-keep-a-changelog": "^0.6.3",
+    "@alexanderfortin/semantic-release-keep-a-changelog": "^0.6.4",
     "@biomejs/biome": "^2.6.9",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/exec": "^7.1.0",
@@ -52,7 +52,7 @@
   },
   "packageManager": "pnpm@12.23.0",
   "engines": {
-    "node": ">=26.13.0"
+    "node": ">=26.13.1"
   },
   "publishConfig": {
     "access": "public"
