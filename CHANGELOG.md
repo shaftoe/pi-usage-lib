@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.8] - 2026-12-01
+
+### Changed
+
+- **deps**: bump dependencies, Node to >=26.13.1
+- **deps-ci**: update dependency semantic-release to v26 (#65)
+- **deps-dev**: update pnpm to v12.23.0 (#63)
+
 ## [0.3.7] - 2026-11-28
 
 ### Changed
@@ -196,6 +204,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - un-pin dependencies, bump deps
 
+[0.3.8]: https://github.com/shaftoe/pi-usage-lib/compare/v0.3.7...v0.3.8
 [0.3.7]: https://github.com/shaftoe/pi-usage-lib/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/shaftoe/pi-usage-lib/compare/v0.3.5...v0.3.6
 [0.3.5]: https://github.com/shaftoe/pi-usage-lib/compare/v0.3.4...v0.3.5
