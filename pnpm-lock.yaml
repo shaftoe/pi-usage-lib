@@ -196,8 +196,8 @@ importers:
         version: 1.0.9
     devDependencies:
       '@alexanderfortin/semantic-release-keep-a-changelog':
-        specifier: ^0.6.5
-        version: 0.6.5(semantic-release@26.0.2(supports-color@7.2.0))
+        specifier: ^0.6.6
+        version: 0.6.6(semantic-release@26.0.2(supports-color@7.2.0))
       '@biomejs/biome':
         specifier: ^2.6.11
         version: 2.6.11
@@ -246,9 +246,9 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@alexanderfortin/semantic-release-keep-a-changelog@0.6.5':
-    resolution: {integrity: sha512-d+b/wFiiwlfFbXVaLK7PUAv1ORv+Q/A0i9L2JjW3L2ZXATqtyIjomVf16T0rE0XQvMnRz7eyAycIeArBugqvBw==}
-    engines: {pnpm: '>=12.23.0'}
+  '@alexanderfortin/semantic-release-keep-a-changelog@0.6.6':
+    resolution: {integrity: sha512-2AhGUOrPuT8arhlNzqsjAbenW+yUr/c3kzMj5fkhD9wFRGB0SahxsCnLwrV1ZW2gIrOkQtBpLKWTFGjk849xow==}
+    engines: {pnpm: '>=12.26.0'}
     peerDependencies:
       semantic-release: '>=26.0.1'
 
@@ -2475,7 +2475,7 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@alexanderfortin/semantic-release-keep-a-changelog@0.6.5(semantic-release@26.0.2(supports-color@7.2.0))':
+  '@alexanderfortin/semantic-release-keep-a-changelog@0.6.6(semantic-release@26.0.2(supports-color@7.2.0))':
     dependencies:
       '@semantic-release/error': 4.0.0
       conventional-changelog-writer: 9.3.0
